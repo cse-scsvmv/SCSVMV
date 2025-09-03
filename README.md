@@ -1,9 +1,9 @@
 # SCSVMV
-Sri Chandra Senkharendra Saraswathi Viswa Maha Vidhyalaya University 
+Sri Chandrasekharendra Saraswathi Viswa Mahavidyalaya 
 # SCSVMV GitHub Enterprise
 
 Welcome to the official GitHub Enterprise of the Department of Computer Science and Engineering,  
-Sri Chandrasekharendra Saraswathi Viswa Maha Vidyalaya (SCSVMV).
+Sri Chandrasekharendra Saraswathi Viswa Mahavidyalaya (SCSVMV).
 
 ## Purpose
 This enterprise hosts organizations for departmental projects, research work, and academic activities.  
